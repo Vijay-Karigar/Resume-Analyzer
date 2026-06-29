@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InterviewAce AI</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2>InterviewAce AI</h2>
+
+            <ul>
+                <li>Dashboard</li>
+                <li>Questions</li>
+                <li>Tracker</li>
+                <li>Notes</li>
+            </ul>
+
+            <button id="themeBtn">
+                Toggle Theme
+            </button>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <h1>Placement Preparation Dashboard</h1>
+
+            <!-- Dashboard Cards -->
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Questions Solved</h3>
+                    <p id="questionCount">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Topics Completed</h3>
+                    <p id="topicCount">0</p>
+                </div>
+
+                <div class="card">
+                    <h3>Notes Saved</h3>
+                    <p id="noteCount">0</p>
+                </div>
+
+            </div>
+
+            <!-- Question Generator -->
+            <section class="generator">
+
+                <h2>Question Generator</h2>
+
+                <select id="role">
+                    <option>Frontend Developer</option>
+                    <option>Java Developer</option>
+                    <option>ECE Engineer</option>
+                </select>
+
+                <button id="generateBtn">
+                    Generate Questions
+                </button>
+
+                <div id="questionBox"></div>
+
+            </section>
+
+            <!-- Progress Tracker -->
+            <section class="tracker">
+
+                <h2>Progress Tracker</h2>
+
+                <label>
+                    <input type="checkbox" class="topic" value="HTML">
+                    HTML
+                </label>
+
+                <label>
+                    <input type="checkbox" class="topic" value="CSS">
+                    CSS
+                </label>
+
+                <label>
+                    <input type="checkbox" class="topic" value="JavaScript">
+                    JavaScript
+                </label>
+
+                <label>
+                    <input type="checkbox" class="topic" value="React">
+                    React
+                </label>
+
+                <div class="progress-container">
+                <div id="progressBar" class="progress-bar"></div>
+                </div>
+                <p id="progressText">0%</p>
+
+            </section>
+            <!--notes section-->
+            <section class="notes">
+
+    <h2>Interview Notes</h2>
+
+    <textarea
+        id="noteInput"
+        placeholder="Write your notes here..."
+        rows="5">
+    </textarea>
+
+    <br><br>
+
+    <button id="saveNoteBtn">
+        Save Note
+    </button>
+
+    <div id="notesContainer"></div>
+
+</section>
+
+<section class="analytics">
+
+    <h2>Analytics Dashboard</h2>
+
+    <canvas id="analyticsChart"></canvas>
+
+</section>
+
+<section class="resume-analyzer">
+
+    <h2>Resume Analyzer</h2>
+
+    <input type="file" id="resumeFile">
+
+    <button id="analyzeBtn">
+        Analyze Resume
+    </button>
+
+    <select id="targetRole">
+    <option>Frontend Developer</option>
+    <option>Java Developer</option>
+    <option>ECE Engineer</option>
+</select>
+
+    <button id="aiResumeReview">
+    AI Resume Review
+</button>
+
+<div id="aiResumeResult"></div>
+
+    <div id="resumeResult">
+
+        <h3>
+    Resume Score:
+    <span id="score">0</span>/100
+    </h3>
+
+    <div class="resume-progress">
+        <div id="resumeProgressBar"></div>
+    </div>
+
+
+
+        <p>
+            <strong>Skills Found:</strong>
+            <span id="skillsFound">None</span>
+        </p>
+
+        <p>
+            <strong>Missing Skills:</strong>
+            <span id="missingSkills">None</span>
+        </p>
+
+        <p>
+            <strong>Suggestions:</strong>
+            <span id="suggestions">Upload a resume</span>
+        </p>
+
+    </div>
+
+</section>
+
+        </main>
+
+    </div>
+
+    <script src="data/questions.js"></script>
+    <script src="data/skills.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
